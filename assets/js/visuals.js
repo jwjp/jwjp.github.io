@@ -160,6 +160,7 @@ function initHeroWireframe() {
 
   let visible = false;
   let running = false;
+  let contextLost = false;
   let frameId = 0;
   let lastDraw = 0;
   let elapsed = 0;
@@ -207,7 +208,7 @@ function initHeroWireframe() {
   }
 
   function syncPlayback() {
-    const shouldRun = visible && !document.hidden && !reducedMotion.matches;
+    const shouldRun = visible && !document.hidden && !reducedMotion.matches && !contextLost;
     if (shouldRun && !running) {
       running = true;
       lastDraw = 0;
@@ -217,7 +218,7 @@ function initHeroWireframe() {
       window.cancelAnimationFrame(frameId);
       frameId = 0;
     }
-    if (reducedMotion.matches) card.classList.remove('is-animated');
+    if (reducedMotion.matches || contextLost) card.classList.remove('is-animated');
   }
 
   card.addEventListener('pointermove', (event) => {
@@ -230,9 +231,8 @@ function initHeroWireframe() {
   reducedMotion.addEventListener('change', syncPlayback);
   canvas.addEventListener('webglcontextlost', (event) => {
     event.preventDefault();
-    visible = false;
+    contextLost = true;
     syncPlayback();
-    card.classList.remove('is-animated');
   });
 
   const visibilityObserver = new IntersectionObserver(([entry]) => {
