@@ -1,6 +1,6 @@
 # Jiwon Min landing page
 
-This repository serves the static landing page at [jwjp.github.io](https://jwjp.github.io/). English is the default language; the Korean version is at `/ko/`.
+This repository serves the static landing page at [jiwon.io](https://jiwon.io/). English is the default language; the Korean version is at `/ko/`.
 
 The content began with the archived `jiwon.io` landing page and now uses a custom editorial design. GitHub Pages serves the files directly from the `gh-pages` branch; `.nojekyll` disables Jekyll processing.
 
