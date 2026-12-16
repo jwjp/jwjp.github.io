@@ -3,3 +3,4 @@ Allow: /
 
 Sitemap: https://jiwon.io/sitemap.xml
 Sitemap: https://jiwon.io/blog/sitemap.xml
+Sitemap: https://jiwon.io/decode/sitemap.xml
