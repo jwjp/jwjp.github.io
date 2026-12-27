@@ -199,7 +199,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
 
 .about { display: grid; grid-template-columns: .8fr 1.2fr; gap: 10%; padding-block: clamp(90px, 11vw, 150px); }
 .section-number { color: var(--accent); }
-.about h2, .values h2, .connect h2 { letter-spacing: -.055em; font-weight: 700; }
+.about h2, .values h2, .tools h2, .connect h2 { letter-spacing: -.055em; font-weight: 700; }
 .about h2 { margin-top: 20px; font-size: clamp(45px, 5vw, 72px); line-height: 1.08; }
 .about-copy { padding-top: 31px; }
 .about-copy p { max-width: 650px; margin-bottom: 24px; color: #33433d; font-size: clamp(17px, 1.55vw, 20px); line-height: 1.75; }
@@ -208,7 +208,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .values { background: var(--soft); }
 .values-inner { padding-block: clamp(78px, 9vw, 120px); }
 .values-heading { display: flex; align-items: end; justify-content: space-between; gap: 24px; margin-bottom: 58px; }
-.values h2 { max-width: 640px; margin-top: 17px; font-size: clamp(40px, 4.5vw, 62px); line-height: 1.12; }
+.values h2, .tools h2 { max-width: 640px; margin-top: 17px; font-size: clamp(40px, 4.5vw, 62px); line-height: 1.12; }
 .values-aside { max-width: 250px; padding-bottom: 6px; color: var(--muted); font-size: 14px; line-height: 1.6; }
 .value-grid { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid #bfcfc2; }
 .value-card { min-height: 255px; padding: 32px 38px 0 0; }
@@ -216,6 +216,12 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .card-label { display: block; color: var(--accent); }
 .value-card h3 { margin-top: 52px; font-size: clamp(23px, 2.2vw, 29px); line-height: 1.2; letter-spacing: -.035em; }
 .value-card p { max-width: 340px; margin-top: 15px; color: var(--muted); font-size: 15px; line-height: 1.7; }
+
+.tools { padding-top: clamp(78px, 9vw, 120px); }
+.tools .value-card { min-height: 0; }
+.tools .value-card h3 { margin-top: 20px; }
+.tools h3 a { border-bottom: 1px solid var(--ink); }
+.tools h3 a:hover { color: var(--accent); border-color: var(--accent); }
 
 .connect {
   position: relative;
