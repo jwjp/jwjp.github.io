@@ -220,7 +220,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .tools { padding-top: clamp(78px, 9vw, 120px); }
 .tools .value-card { min-height: 0; }
 .tools .value-card h3 { margin-top: 20px; }
-@media (min-width: 681px) { .tools .value-card { padding-bottom: 32px; } .tools .value-grid { grid-template-columns: repeat(3, 1fr); } .tools .value-card:nth-child(3n + 1) { padding-left: 0; border-left: 0; } .tools .value-card:nth-child(n + 4) { border-top: 1px solid #bfcfc2; } }
+@media (min-width: 681px) { .tools .value-card { padding-bottom: 32px; } .tools .value-grid { grid-template-columns: repeat(3, 1fr); } .tools .value-card:nth-child(3n + 1) { padding-left: 0; border-left: 0; } .tools .value-card:nth-child(n + 4) { border-top: 1px solid #bfcfc2; } .tools .value-card:nth-child(3n + 1):last-child { grid-column: 1 / -1; } }
 .tools h3 a { border-bottom: 1px solid var(--ink); }
 .tools h3 a:hover { color: var(--accent); border-color: var(--accent); }
 
